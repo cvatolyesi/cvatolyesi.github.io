@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CV Atölyesi</title>
+<meta name="claude:search" content="Küçük bir dijital hizmet atölyesinin tek sayfalık web sitesi: CV ve kariyer belgeleri, işletmeler için grafik tasarım, web sitesi ve küçük yazılım işleri, içerik ve metin yazımı ile hazır dijital ürünler. Koyu lacivert ve sarı renkli, bir çalışma masası çizimiyle açılan, paketleri ve sipariş adımlarını gösteren bir hizmet sitesi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#0b1428;--navy2:#13203d;--y:#ffd23f;--r:#ff5a5f;--g:#3ddc84;
+--bg:light-dark(#ffffff,#0f1a33);--alt:light-dark(#f3f1ea,#13203d);--card:light-dark(#ffffff,#18264a);--ink:light-dark(#0b1428,#f4f6fb);--mute:light-dark(#4a5570,#a9b4cc);--line:light-dark(#dfdcd2,#2a3b66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px)}
+h3{font-size:20px;line-height:1.25}
+p{margin:0}
+.lead{font-size:18px;max-width:58ch}
+.mute{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:800;text-decoration:none;border:2px solid transparent}
+.btn.y{background:var(--y);color:var(--navy)}
+.btn.o{border-color:currentColor}
+.btn:focus-visible,nav a:focus-visible,summary:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+
+/* üst menü */
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#f4f6fb;border-bottom:1px solid #24345c}
+header .wrap{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none;margin-right:auto}
+.logo i{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--y);color:var(--navy);font-style:normal;font-size:15px}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:8px 12px;border-radius:8px;text-decoration:none;color:#c9d2e6;font-weight:500;font-size:15px}
+nav a:hover{color:#fff;background:#1c2c55}
+@media(max-width:760px){nav{order:3;width:100%}header .btn{min-height:40px;padding:0 14px}}
+
+/* açılış */
+.hero{background:var(--navy);color:#f4f6fb;padding-top:clamp(28px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1 span{display:block}
+.hero .lead{color:#c9d2e6;margin-top:18px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}
+.chips li{padding:6px 12px;border-radius:99px;background:#1c2c55;color:#e3e8f3;font-size:14px;font-weight:500}
+.scene{width:100%;height:auto;display:block}
+
+/* hizmet şeridi */
+.strip{background:var(--y);color:var(--navy)}
+.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:4px}
+.strip a{display:block;padding:18px 14px;text-decoration:none;border-radius:10px}
+.strip a:hover{background:#0b142812}
+.strip b{display:block;font-size:18px}
+.strip span{font-size:14px}
+
+/* bölümler */
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:36px}
+@media(max-width:760px){.sec-head{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-block;margin-bottom:12px;padding:4px 12px;border-radius:99px;font-size:14px;font-weight:700;background:var(--navy);color:var(--y)}
+.alt{background:var(--alt)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.plan{display:flex;flex-direction:column;gap:12px;padding:24px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.plan.best{border:2px solid var(--y);box-shadow:0 10px 30px #0b142814}
+.plan .price{font-size:34px;font-weight:800;line-height:1}
+.plan .price small{font-size:15px;font-weight:500;color:var(--mute)}
+.plan ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.plan li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px}
+.plan li::before{content:"";width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%230b1428' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.plan .meta{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-size:14px;color:var(--mute)}
+.badge{align-self:flex-start;padding:3px 10px;border-radius:99px;background:var(--y);color:var(--navy);font-size:13px;font-weight:800}
+.extras{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.extras span{padding:10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:15px}
+.extras b{margin-left:6px}
+.note{margin-top:16px;font-size:14px;color:var(--mute)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{padding:24px;border-radius:16px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.card svg{width:44px;height:44px}
+.card .ask{margin-top:auto;font-size:14px;font-weight:700;color:var(--mute)}
+
+/* süreç */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;counter-reset:s;padding:0;margin:0;list-style:none}
+.steps li{position:relative;padding-top:64px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--y);font-weight:800;font-size:20px}
+.steps h3{margin-bottom:6px}
+.yband{background:var(--y);color:var(--navy)}
+.yband .tag{background:var(--navy);color:var(--y)}
+.yband .mute{color:#3a3f4f}
+
+/* SSS */
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:18px 0;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--mute)}
+details[open] summary::after{content:"−"}
+details p{padding-bottom:18px;max-width:70ch;color:var(--mute)}
+.faq{max-width:860px}
+
+/* iletişim */
+.contact{background:var(--navy);color:#f4f6fb}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.contact .lead{color:#c9d2e6;margin-top:14px}
+.links{display:grid;gap:10px}
+.links a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:16px 18px;border-radius:14px;background:#13203d;border:1px solid #24345c;text-decoration:none}
+.links a:hover{border-color:var(--y)}
+.links b{font-size:17px}
+.links span{grid-column:1;color:#a9b4cc;font-size:14px}
+.links em{grid-row:1/3;grid-column:2;font-style:normal;color:var(--y);font-weight:800}
+footer{background:#070d1c;color:#8f9ab3;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:20px max(5vw,16px)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#ust"><i>CV</i>CV Atölyesi</a>
+    <nav aria-label="Bölümler">
+      <a href="#kariyer">Kariyer</a>
+      <a href="#tasarim">Grafik tasarım</a>
+      <a href="#web">Web ve yazılım</a>
+      <a href="#icerik">İçerik ve metin</a>
+      <a href="#urunler">Hazır ürünler</a>
+      <a href="#sss">Sorular</a>
+    </nav>
+    <a class="btn y" id="top-cta" href="#iletisim">Teklif al</a>
+  </div>
+</header>
+
+<section class="band hero" id="ust">
+  <div class="wrap">
+    <div>
+      <h1><span>CV'den logoya,</span><span>menüden web sitesine.</span></h1>
+      <p class="lead">Kişilere ve küçük işletmelere dijital hizmet veren bir atölye. İş başvurusu belgelerini, işletme görsellerini, basit web sitelerini ve günlük işleri kolaylaştıran araçları hazırlıyoruz. Ne alacağınızı ve ne ödeyeceğinizi işe başlamadan bilirsiniz.</p>
+      <div class="cta">
+        <a class="btn y" href="#iletisim">İhtiyacını yaz, teklif al</a>
+        <a class="btn o" href="#kariyer">Hizmetlere bak</a>
+      </div>
+      <ul class="chips">
+        <li>Türkçe ve İngilizce</li>
+        <li>Net paketler</li>
+        <li>Revizyon hakkı</li>
+        <li>Online teslim</li>
+      </ul>
+    </div>
+
+    <svg class="scene" viewBox="0 0 640 520" role="img" aria-label="Bir çalışma masasında açık bir web sitesi, bir CV sayfası, bir kafe menüsü ve bir kalem">
+      <defs>
+        <linearGradient id="gLamp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd23f" stop-opacity=".28"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></linearGradient>
+        <linearGradient id="gDesk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22345f"/><stop offset="1" stop-color="#16244a"/></linearGradient>
+        <linearGradient id="gScr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9edf6"/></linearGradient>
+      </defs>
+      <!-- ışık -->
+      <path d="M380 0 L560 0 L640 330 L180 330 Z" fill="url(#gLamp)"/>
+      <!-- masa -->
+      <path d="M0 330 H640 V520 H0 Z" fill="url(#gDesk)"/>
+      <path d="M0 330 H640 V340 H0 Z" fill="#2c4174"/>
+      <!-- monitör -->
+      <ellipse cx="300" cy="352" rx="120" ry="10" fill="#0a1226" opacity=".6"/>
+      <path d="M270 300 h60 l10 50 h-80 z" fill="#3a4c7c"/>
+      <path d="M300 300 h30 l10 50 h-40 z" fill="#2c3c66"/>
+      <rect x="90" y="40" width="420" height="270" rx="16" fill="#0e1830"/>
+      <rect x="102" y="52" width="396" height="246" rx="8" fill="url(#gScr)"/>
+      <!-- tarayıcı -->
+      <rect x="102" y="52" width="396" height="26" rx="8" fill="#dfe4ef"/>
+      <rect x="102" y="66" width="396" height="12" fill="#dfe4ef"/>
+      <circle cx="118" cy="65" r="4" fill="#ff5a5f"/><circle cx="132" cy="65" r="4" fill="#ffd23f"/><circle cx="146" cy="65" r="4" fill="#3ddc84"/>
+      <rect x="166" y="59" width="200" height="12" rx="6" fill="#fff"/>
+      <!-- site içi -->
+      <rect x="116" y="92" width="200" height="16" rx="4" fill="#0b1428"/>
+      <rect x="116" y="116" width="160" height="16" rx="4" fill="#0b1428"/>
+      <rect x="116" y="144" width="180" height="7" rx="3" fill="#9aa5bd"/>
+      <rect x="116" y="157" width="150" height="7" rx="3" fill="#9aa5bd"/>
+      <rect x="116" y="176" width="86" height="24" rx="6" fill="#ffd23f"/>
+      <rect x="334" y="92" width="150" height="108" rx="10" fill="#0b1428"/>
+      <circle cx="370" cy="130" r="18" fill="#ff5a5f"/>
+      <path d="M392 182 l26 -40 l26 40 z" fill="#3ddc84"/>
+      <path d="M428 182 l18 -26 l18 26 z" fill="#ffd23f"/>
+      <rect x="116" y="216" width="116" height="66" rx="8" fill="#fff" stroke="#d3d9e6"/>
+      <rect x="242" y="216" width="116" height="66" rx="8" fill="#fff" stroke="#d3d9e6"/>
+      <rect x="368" y="216" width="116" height="66" rx="8" fill="#fff" stroke="#d3d9e6"/>
+      <rect x="128" y="230" width="40" height="8" rx="3" fill="#0b1428"/><rect x="128" y="246" width="88" height="5" rx="2" fill="#b7c0d3"/><rect x="128" y="256" width="70" height="5" rx="2" fill="#b7c0d3"/>
+      <rect x="254" y="230" width="40" height="8" rx="3" fill="#0b1428"/><rect x="254" y="246" width="88" height="5" rx="2" fill="#b7c0d3"/><rect x="254" y="256" width="70" height="5" rx="2" fill="#b7c0d3"/>
+      <rect x="380" y="230" width="40" height="8" rx="3" fill="#0b1428"/><rect x="380" y="246" width="88" height="5" rx="2" fill="#b7c0d3"/><rect x="380" y="256" width="70" height="5" rx="2" fill="#b7c0d3"/>
+      <!-- etiket: web -->
+      <g font-family="Plus Jakarta Sans,system-ui,sans-serif" font-weight="800" font-size="15">
+        <rect x="430" y="20" width="108" height="30" rx="15" fill="#3ddc84"/>
+        <text x="484" y="40" text-anchor="middle" fill="#0b1428">Web sitesi</text>
+      </g>
+      <!-- CV sayfası -->
+      <g transform="rotate(-8 130 420)">
+        <path d="M44 352 h170 v20 l-4 196 H40 z" fill="#0a1226" opacity=".35" transform="translate(10 10)"/>
+        <rect x="40" y="340" width="176" height="230" rx="6" fill="#fbfaf6"/>
+        <path d="M216 340 v230 h-10 v-230 z" fill="#e7e3d8"/>
+        <circle cx="72" cy="374" r="18" fill="#0b1428"/>
+        <rect x="100" y="362" width="92" height="10" rx="3" fill="#0b1428"/>
+        <rect x="100" y="378" width="64" height="7" rx="3" fill="#ff5a5f"/>
+        <rect x="56" y="408" width="54" height="7" rx="3" fill="#0b1428"/>
+        <rect x="56" y="422" width="140" height="5" rx="2" fill="#b7c0d3"/>
+        <rect x="56" y="432" width="128" height="5" rx="2" fill="#b7c0d3"/>
+        <rect x="56" y="442" width="134" height="5" rx="2" fill="#b7c0d3"/>
+        <rect x="56" y="462" width="54" height="7" rx="3" fill="#0b1428"/>
+        <rect x="56" y="476" width="140" height="5" rx="2" fill="#b7c0d3"/>
+        <rect x="56" y="486" width="110" height="5" rx="2" fill="#b7c0d3"/>
+      </g>
+      <g font-family="Plus Jakarta Sans,system-ui,sans-serif" font-weight="800" font-size="15">
+        <rect x="26" y="306" width="58" height="30" rx="15" fill="#ffd23f"/>
+        <text x="55" y="326" text-anchor="middle" fill="#0b1428">CV</text>
+      </g>
+      <!-- menü kartı -->
+      <g transform="rotate(7 500 430)">
+        <rect x="438" y="350" width="150" height="200" rx="8" fill="#0a1226" opacity=".35" transform="translate(8 10)"/>
+        <rect x="430" y="344" width="150" height="200" rx="8" fill="#ff5a5f"/>
+        <rect x="442" y="356" width="126" height="176" rx="5" fill="#fff4f0"/>
+        <circle cx="505" cy="386" r="16" fill="#ff5a5f"/>
+        <path d="M497 380 h16 v8 a8 8 0 0 1 -16 0 z" fill="#fff4f0"/>
+        <rect x="470" y="410" width="70" height="8" rx="3" fill="#0b1428"/>
+        <rect x="456" y="430" width="60" height="5" rx="2" fill="#9aa5bd"/><rect x="530" y="430" width="24" height="5" rx="2" fill="#0b1428"/>
+        <rect x="456" y="444" width="70" height="5" rx="2" fill="#9aa5bd"/><rect x="530" y="444" width="24" height="5" rx="2" fill="#0b1428"/>
+        <rect x="456" y="458" width="52" height="5" rx="2" fill="#9aa5bd"/><rect x="530" y="458" width="24" height="5" rx="2" fill="#0b1428"/>
+        <rect x="456" y="472" width="64" height="5" rx="2" fill="#9aa5bd"/><rect x="530" y="472" width="24" height="5" rx="2" fill="#0b1428"/>
+        <rect x="456" y="500" width="98" height="18" rx="9" fill="#ffd23f"/>
+      </g>
+      <g font-family="Plus Jakarta Sans,system-ui,sans-serif" font-weight="800" font-size="15">
+        <rect x="540" y="318" width="76" height="30" rx="15" fill="#fbfaf6"/>
+        <text x="578" y="338" text-anchor="middle" fill="#0b1428">Menü</text>
+      </g>
+      <!-- kalem -->
+      <g transform="rotate(-28 330 450)">
+        <rect x="250" y="442" width="150" height="16" rx="3" fill="#ffd23f"/>
+        <rect x="250" y="450" width="150" height="8" fill="#e5b726"/>
+        <rect x="236" y="442" width="18" height="16" rx="3" fill="#ff5a5f"/>
+        <path d="M400 442 l26 8 l-26 8 z" fill="#f1d6a8"/>
+        <path d="M418 447.5 l8 2.5 l-8 2.5 z" fill="#0b1428"/>
+      </g>
+      <!-- fincan -->
+      <ellipse cx="604" cy="470" rx="30" ry="7" fill="#0a1226" opacity=".5"/>
+      <path d="M578 420 h48 l-6 48 h-36 z" fill="#f4f6fb"/>
+      <path d="M602 420 h24 l-6 48 h-18 z" fill="#d5dbe8"/>
+      <path d="M626 430 a12 12 0 0 1 0 24" fill="none" stroke="#d5dbe8" stroke-width="6"/>
+    </svg>
+  </div>
+</section>
+
+<div class="band strip" style="padding-block:10px">
+  <div class="wrap">
+    <a href="#kariyer"><b>Kariyer</b><span>CV, ön yazı, LinkedIn</span></a>
+    <a href="#tasarim"><b>Grafik tasarım</b><span>Logo, menü, gönderi</span></a>
+    <a href="#web"><b>Web ve yazılım</b><span>Site, form, otomasyon</span></a>
+    <a href="#icerik"><b>İçerik ve metin</b><span>Yazı, çeviri, sunum</span></a>
+    <a href="#urunler"><b>Hazır ürünler</b><span>Şablon ve rehberler</span></a>
+  </div>
+</div>
+
+<section class="band" id="kariyer">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="tag">Kariyer</span><h2>İş başvurusu belgeleri, ATS uyumlu</h2></div>
+      <p class="lead mute">Şirketlerin başvuru yazılımları CV'yi sırayla okur. Tek sütunlu, tablosuz ve sonuç odaklı bir CV hem yazılımdan geçer hem okuyana ne yaptığınızı hızla anlatır.</p>
+    </div>
+    <div class="plans" id="cv-plans"></div>
+    <div class="extras" id="cv-extras"></div>
+    <p class="note">Hiçbir belge iş ya da mülakat garantisi vermez. Bilgilerinizi yalnızca belgeniz için kullanırız.</p>
+  </div>
+</section>
+
+<section class="band alt" id="tasarim">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="tag">Grafik tasarım</span><h2>Kafe, kuaför ve butikler için görseller</h2></div>
+      <p class="lead mute">Menü okunaklı, kampanya tek bakışta anlaşılır olsun. Logo, kapak ve gönderiler aynı renk ve yazı tipiyle hazırlanır, profiliniz tanınır görünür.</p>
+    </div>
+    <div class="plans" id="gd-plans"></div>
+    <p class="note">Fiyata dahil olmayanlar: baskı, kargo, fotoğraf çekimi ve hesap yönetimi. Baskı isterseniz matbaaya vereceğiniz dosyayı hazır teslim ederiz.</p>
+  </div>
+</section>
+
+<section class="band" id="web">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="tag">Web ve yazılım</span><h2>İşinizi internete taşıyan küçük ve sağlam araçlar</h2></div>
+      <p class="lead mute">Büyük ajans projeleri değil; bir işletmenin ya da kişinin hemen kullanacağı, bakımı kolay işler. Her iş için önce ne yapılacağını yazılı olarak netleştirir, sonra fiyat veririz.</p>
+    </div>
+    <div class="cards" id="web-cards"></div>
+  </div>
+</section>
+
+<section class="band alt" id="icerik">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="tag">İçerik ve metin</span><h2>Yazılması gereken her şey</h2></div>
+      <p class="lead mute">Sosyal medya, ürün sayfası, sunum ya da İngilizce yazışma. Metni amacına ve okuyanına göre yazar, istenirse tasarımla birlikte teslim ederiz.</p>
+    </div>
+    <div class="cards" id="txt-cards"></div>
+  </div>
+</section>
+
+<section class="band" id="urunler">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="tag">Hazır ürünler</span><h2>Kendin yapmak istersen: şablon ve rehberler</h2></div>
+      <p class="lead mute">Word dosyaları, Türkçe ve İngilizce. Ödemeden sonra dosya olarak iletilir, Microsoft Word ya da ücretsiz Google Dokümanlar ile açılır.</p>
+    </div>
+    <div class="plans" id="shop-plans"></div>
+    <p class="note">Kişisel kullanım içindir, yeniden satılamaz. Dosya açılmaz ya da eksik çıkarsa yazın, düzeltelim veya ücretini iade edelim.</p>
+  </div>
+</section>
+
+<section class="band yband" id="nasil">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="tag">Nasıl çalışıyoruz</span><h2>Dört adımda teslim</h2></div>
+      <p class="lead mute">Süre, gerekli bilgiler bize ulaştığında başlar. Taslağı görüp düzeltme isteyebilirsiniz.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>İhtiyacını yaz</h3><p>Instagram'dan ya da sipariş sayfasından ne istediğini kısaca anlat.</p></li>
+      <li><h3>Paket ve süre netleşir</h3><p>Uygun paketi, teslim gününü ve gereken bilgileri yazılı olarak iletiriz.</p></li>
+      <li><h3>Taslak gelir</h3><p>Söz verdiğimiz günde ilk taslağı göndeririz, paketindeki revizyon hakkıyla düzelttirebilirsin.</p></li>
+      <li><h3>Teslim</h3><p>Son dosyalar Word, PDF, PNG ya da canlı bağlantı olarak elinde.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="sss">
+  <div class="wrap faq">
+    <span class="tag">Sorular</span>
+    <h2 style="margin-bottom:16px">Sık sorulanlar</h2>
+    <details><summary>Yüz yüze görüşmemiz gerekiyor mu?</summary><p>Hayır. Tüm işler online yürür: bilgiler mesajla gelir, dosyalar mesaj ya da e-postayla teslim edilir. İzmir'deki işletmelerle istenirse yüz yüze de görüşülebilir.</p></details>
+    <details><summary>Revizyon ne demek, kaç kez düzeltme isteyebilirim?</summary><p>Revizyon, teslim edilen taslakta değişiklik isteme hakkıdır. Sayısı paketin üzerinde yazar. İşin kapsamını değiştiren istekler (örneğin tek görselin üç görsele çıkması) yeni teklif gerektirir.</p></details>
+    <details><summary>İngilizce CV ve metinler doğru olacak mı?</summary><p>İngilizce belgeler iş dünyasında kullanılan ifadelerle yazılır ve teslimden önce dil bilgisi ile tutarlılık kontrolünden geçer. Kendi kontrolünüz için Türkçe karşılığını da isteyebilirsiniz.</p></details>
+    <details><summary>Listede olmayan bir işim var, yapabilir misiniz?</summary><p>Muhtemelen evet. Tasarım, metin, tablo, sunum, basit web ve otomasyon işlerinin çoğunu yapıyoruz. Ne istediğinizi yazın, yapabileceksek paket ve süre öneririz, yapamayacaksak açıkça söyleriz.</p></details>
+    <details><summary>Örneklerdeki işletmeler gerçek mi?</summary><p>Hayır. Örnek görsellerdeki markalar, kişiler ve fiyatlar kurgusaldır, tarzı göstermek için hazırlanmıştır.</p></details>
+  </div>
+</section>
+
+<section class="band contact" id="iletisim">
+  <div class="wrap">
+    <div>
+      <h2>Ne lazım, yaz, birlikte netleştirelim</h2>
+      <p class="lead">En hızlı yol Instagram mesajı. Ne istediğini iki cümleyle yazman yeterli, uygun paketi ve teslim gününü biz önerelim.</p>
+    </div>
+    <div class="links" id="links"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yil">2026</span> CV Atölyesi · İzmir</span>
+    <span>Kariyer belgeleri · Grafik tasarım · Web ve yazılım · İçerik</span>
+  </div>
+</footer>
+
+<script>
+{
+/* ===== Ayarlar: bilgileri buradan güncelle ===== */
+const AYAR = {
+  fiyatGoster: false,          // false yapılırsa fiyatların yerine "Fiyat için yaz" görünür
+  instagram: "https://www.instagram.com/cv.atolyesi/",
+  tiktok: "https://www.tiktok.com/@cv.atolyesi",
+  bionluk: "https://bionluk.com/cvatolyesitr",
+  shopier: "https://www.shopier.com/cvatolyesi"
+};
+
+const CV = [
+  {ad:"Başlangıç", fiyat:600, alt:"Tek dilde, sağlam bir CV", ic:["ATS uyumlu CV (Türkçe veya İngilizce)","Sonuç odaklı cümlelerle yeniden yazım","Word ve PDF teslim"], meta:"1 revizyon"},
+  {ad:"Standart", fiyat:950, alt:"İki dil ve ön yazı", ic:["Türkçe ve İngilizce CV","Ön yazı","Word ve PDF teslim"], meta:"2 revizyon", one:true},
+  {ad:"Komple", fiyat:1500, alt:"Başvuru setinin tamamı", ic:["Türkçe ve İngilizce CV","Ön yazı","LinkedIn profil yazımı (başlık, hakkında, deneyim)"], meta:"Revizyon dahil"}
+];
+const CV_EK = [["Yalnız LinkedIn profili",700],["Mülakat hazırlığı",500],["Ek dil veya pozisyon uyarlaması",300]];
+
+const GD = [
+  {ad:"Başlangıç: Tek görsel", fiyat:270, alt:"Hızlı bir ihtiyaç için", ic:["1 sosyal medya gönderisi","ya da tek sayfa menü veya fiyat listesi","PNG teslim"], meta:"2 günde teslim · 1 revizyon"},
+  {ad:"Standart: Kapak + 2 gönderi", fiyat:450, alt:"Düzenli paylaşıma başlayanlara", ic:["1 kapak görseli (Facebook veya Google İşletme)","Aynı tarzda 2 sosyal medya gönderisi","PNG teslim"], meta:"3 günde teslim · 2 revizyon", one:true},
+  {ad:"Komple: Logo + kapak + 4 gönderi", fiyat:780, alt:"Yeni açılan ya da görünümünü yenileyen işletmelere", ic:["Sade bir logo (PNG ve tabela için SVG)","1 kapak görseli","4 gönderi, biri menü veya fiyat listesi olabilir"], meta:"4 günde teslim · 3 revizyon"}
+];
+
+const ik = {
+  site:'<svg viewBox="0 0 44 44"><rect x="4" y="8" width="36" height="28" rx="5" fill="#0b1428"/><rect x="8" y="16" width="28" height="16" rx="2" fill="#fff"/><circle cx="10" cy="12" r="1.6" fill="#ff5a5f"/><circle cx="15" cy="12" r="1.6" fill="#ffd23f"/><rect x="11" y="20" width="12" height="3" rx="1" fill="#0b1428"/><rect x="11" y="26" width="8" height="3" rx="1" fill="#ffd23f"/></svg>',
+  form:'<svg viewBox="0 0 44 44"><rect x="8" y="4" width="28" height="36" rx="5" fill="#0b1428"/><rect x="13" y="11" width="18" height="5" rx="2" fill="#fff"/><rect x="13" y="20" width="18" height="5" rx="2" fill="#fff"/><rect x="13" y="29" width="10" height="5" rx="2" fill="#3ddc84"/></svg>',
+  tablo:'<svg viewBox="0 0 44 44"><rect x="5" y="7" width="34" height="30" rx="5" fill="#0b1428"/><path d="M5 17h34M5 27h34M17 7v30M28 7v30" stroke="#fff" stroke-width="2"/><rect x="18" y="18" width="9" height="8" fill="#3ddc84"/></svg>',
+  bot:'<svg viewBox="0 0 44 44"><rect x="8" y="12" width="28" height="24" rx="8" fill="#0b1428"/><circle cx="17" cy="24" r="3" fill="#ffd23f"/><circle cx="27" cy="24" r="3" fill="#ffd23f"/><rect x="20" y="5" width="4" height="7" fill="#0b1428"/><circle cx="22" cy="5" r="3" fill="#ff5a5f"/></svg>',
+  yazi:'<svg viewBox="0 0 44 44"><rect x="6" y="6" width="32" height="32" rx="6" fill="#0b1428"/><rect x="12" y="13" width="20" height="3" rx="1" fill="#fff"/><rect x="12" y="20" width="20" height="3" rx="1" fill="#fff"/><rect x="12" y="27" width="12" height="3" rx="1" fill="#ffd23f"/></svg>',
+  ceviri:'<svg viewBox="0 0 44 44"><rect x="4" y="8" width="22" height="18" rx="5" fill="#0b1428"/><rect x="18" y="18" width="22" height="18" rx="5" fill="#ff5a5f"/><text x="15" y="21" font-size="10" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">TR</text><text x="29" y="31" font-size="10" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">EN</text></svg>',
+  sunum:'<svg viewBox="0 0 44 44"><rect x="5" y="6" width="34" height="24" rx="4" fill="#0b1428"/><rect x="11" y="20" width="5" height="6" fill="#3ddc84"/><rect x="19" y="15" width="5" height="11" fill="#ffd23f"/><rect x="27" y="11" width="5" height="15" fill="#ff5a5f"/><path d="M22 30v8M15 38h14" stroke="#0b1428" stroke-width="3" stroke-linecap="round"/></svg>',
+  plan:'<svg viewBox="0 0 44 44"><rect x="6" y="8" width="32" height="30" rx="5" fill="#0b1428"/><rect x="6" y="8" width="32" height="8" rx="4" fill="#ff5a5f"/><g fill="#fff"><rect x="11" y="20" width="5" height="5" rx="1"/><rect x="19" y="20" width="5" height="5" rx="1"/><rect x="27" y="20" width="5" height="5" rx="1"/><rect x="11" y="28" width="5" height="5" rx="1"/></g><rect x="19" y="28" width="5" height="5" rx="1" fill="#ffd23f"/></svg>'
+};
+
+const WEB = [
+  [ik.site,"Tanıtım sitesi","İşletme ya da kişisel tek sayfalık site: hizmetler, fiyatlar, harita, iletişim. Telefonda düzgün görünür, ücretsiz adreste ya da kendi alan adınızda yayınlanır."],
+  [ik.form,"Sipariş ve randevu formu","Müşterinin bilgi bıraktığı, size tablo ya da e-posta olarak düşen basit formlar."],
+  [ik.tablo,"Excel ve Google E-Tablolar","Stok, gelir-gider, müşteri listesi ya da fiyat hesabı için formüllü, kullanımı kolay tablolar."],
+  [ik.bot,"Küçük otomasyonlar","Tekrar eden işleri azaltan betikler ve araçlar: dosya düzenleme, toplu metin, rapor hazırlama."]
+];
+const TXT = [
+  [ik.yazi,"Sosyal medya metinleri","Gönderi açıklamaları, profil yazısı, kampanya duyurusu ve aylık paylaşım planı."],
+  [ik.plan,"Ürün ve hizmet açıklamaları","E-ticaret, Shopier, Trendyol ya da kendi siteniz için satış odaklı ve doğru bilgili ürün sayfaları."],
+  [ik.ceviri,"Türkçe ve İngilizce metin","Çeviri, İngilizce e-posta ve teklif yazımı, metin düzeltme."],
+  [ik.sunum,"Sunum ve dosya düzeni","Sunum, teklif dosyası, broşür metni ve dağınık bilgilerin düzenli bir belgeye dönüşmesi."]
+];
+
+const SHOP = [
+  {ad:"CV Şablon Paketi", fiyat:199, alt:"6 tasarım, Türkçe ve İngilizce", ic:["12 düzenlenebilir Word dosyası","3 doldurulmuş örnek CV","Kullanım ve ATS rehberi"]},
+  {ad:"Ön Yazı Şablonları", fiyat:99, alt:"6 durum, Türkçe ve İngilizce", ic:["12 Word dosyası","Yeni mezun, staj, kariyer değişikliği…","E-posta konu satırı örnekleri"]},
+  {ad:"LinkedIn Profil Rehberi", fiyat:129, alt:"Adım adım PDF ve çalışma dosyası", ic:["Başlık, hakkında, deneyim","Hazır kalıplar ve mesajlar","İlk dört hafta planı"]},
+  {ad:"Kariyer Seti", fiyat:329, alt:"Üç ürün bir arada", ic:["CV şablonları","Ön yazı şablonları","LinkedIn rehberi"], one:true, rozet:"Üçü bir arada, daha avantajlı"}
+];
+
+const tl = n => n.toLocaleString("tr-TR") + " TL";
+const fiyat = (n, pre="") => AYAR.fiyatGoster ? `<div class="price">${pre}${tl(n)}</div>` : `<div class="price"><small>Fiyat için yazın</small></div>`;
+const plan = p => `<article class="plan${p.one?" best":""}">
+  ${p.one?`<span class="badge">${p.rozet||"En çok tercih edilen"}</span>`:""}
+  <h3>${p.ad}</h3><p class="mute">${p.alt}</p>
+  ${fiyat(p.fiyat)}
+  <ul>${p.ic.map(x=>`<li>${x}</li>`).join("")}</ul>
+  ${p.meta?`<p class="meta">${p.meta}</p>`:""}
+</article>`;
+const card = ([svg,h,t]) => `<article class="card">${svg}<h3>${h}</h3><p class="mute">${t}</p><p class="ask">Kapsama göre fiyat verilir</p></article>`;
+
+document.getElementById("cv-plans").innerHTML = CV.map(plan).join("");
+document.getElementById("cv-extras").innerHTML = CV_EK.map(([a,f])=>`<span>${a}${AYAR.fiyatGoster?`<b>${tl(f)}</b>`:""}</span>`).join("");
+document.getElementById("gd-plans").innerHTML = GD.map(plan).join("");
+document.getElementById("web-cards").innerHTML = WEB.map(card).join("");
+document.getElementById("txt-cards").innerHTML = TXT.map(card).join("");
+document.getElementById("shop-plans").innerHTML = SHOP.map(plan).join("");
+
+const L = [
+  [AYAR.instagram,"Instagram","@cv.atolyesi · mesajla sipariş ve sorular","Yaz"],
+  [AYAR.shopier,"Shopier mağazası","Hazır şablon ve rehberler, kartla güvenli ödeme","Git"],
+  [AYAR.bionluk,"Bionluk","Platform güvencesiyle sipariş vermek istersen","Gör"],
+  [AYAR.tiktok,"TikTok","Kısa CV ve mülakat ipuçları","İzle"]
+].filter(x=>x[0]);
+document.getElementById("links").innerHTML = L.map(([u,b,s,e])=>`<a href="${u}" target="_blank" rel="noopener"><b>${b}</b><span>${s}</span><em>${e} →</em></a>`).join("");
+
+document.getElementById("yil").textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
