@@ -370,11 +370,11 @@ const AYAR = {
 };
 
 const CV = [
-  {ad:"Başlangıç", fiyat:600, alt:"Tek dilde, sağlam bir CV", ic:["ATS uyumlu CV (Türkçe veya İngilizce)","Sonuç odaklı cümlelerle yeniden yazım","Word ve PDF teslim"], meta:"1 revizyon"},
-  {ad:"Standart", fiyat:950, alt:"İki dil ve ön yazı", ic:["Türkçe ve İngilizce CV","Ön yazı","Word ve PDF teslim"], meta:"2 revizyon", one:true},
-  {ad:"Komple", fiyat:1500, alt:"Başvuru setinin tamamı", ic:["Türkçe ve İngilizce CV","Ön yazı","LinkedIn profil yazımı (başlık, hakkında, deneyim)"], meta:"Revizyon dahil"}
+  {ad:"Başlangıç", fiyat:360, alt:"Tek dilde, sağlam bir CV", ic:["ATS uyumlu CV (Türkçe veya İngilizce)","Sonuç odaklı cümlelerle yeniden yazım","Word ve PDF teslim"], meta:"1 revizyon"},
+  {ad:"Standart", fiyat:570, alt:"İki dil ve ön yazı", ic:["Türkçe ve İngilizce CV","Ön yazı","Word ve PDF teslim"], meta:"2 revizyon", one:true},
+  {ad:"Komple", fiyat:900, alt:"Başvuru setinin tamamı", ic:["Türkçe ve İngilizce CV","Ön yazı","LinkedIn profil yazımı (başlık, hakkında, deneyim)"], meta:"Revizyon dahil"}
 ];
-const CV_EK = [["Yalnız LinkedIn profili",700],["Mülakat hazırlığı",500],["Ek dil veya pozisyon uyarlaması",300]];
+const CV_EK = [["Yalnız LinkedIn profili","280 TL'den başlar"],["Mülakat hazırlığı",500],["Ek dil veya pozisyon uyarlaması",300]];
 
 const GD = [
   {ad:"Başlangıç: Tek görsel", fiyat:270, alt:"Hızlı bir ihtiyaç için", ic:["1 sosyal medya gönderisi","ya da tek sayfa menü veya fiyat listesi","PNG teslim"], meta:"2 günde teslim · 1 revizyon"},
@@ -413,7 +413,7 @@ const SHOP = [
   {ad:"Kariyer Seti", fiyat:329, alt:"Üç ürün bir arada", ic:["CV şablonları","Ön yazı şablonları","LinkedIn rehberi"], one:true, rozet:"Üçü bir arada, daha avantajlı"}
 ];
 
-const tl = n => n.toLocaleString("tr-TR") + " TL";
+const tl = n => typeof n === "string" ? n : n.toLocaleString("tr-TR") + " TL";
 const fiyat = (n, pre="") => AYAR.fiyatGoster ? `<div class="price">${pre}${tl(n)}</div>` : `<div class="price"><small>Fiyat için yazın</small></div>`;
 const plan = p => `<article class="plan${p.one?" best":""}">
   ${p.one?`<span class="badge">${p.rozet||"En çok tercih edilen"}</span>`:""}
